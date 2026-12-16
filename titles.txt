@@ -1,0 +1,8 @@
+# Who can say yes to your offer, best first. One line for each level, words separated by commas.
+# The script looks for the top line first. When nobody on that line is named, it takes the next line.
+# In a small company the owner decides, so owners come first. Selling something a manager buys (dispatch software,
+# fleet tracking, bookkeeping)? Put that manager's title at the top.
+owner, co-owner, proprietor, founder, co-founder
+president, ceo, chief executive officer, chief executive
+principal, partner, managing partner, managing member
+general manager, operations manager

@@ -1,0 +1,8 @@
+# Shared addresses that should never get a cold email. One or more per line: the part before the @.
+# These go to machines, to accounting or to job applicants, or they exist to catch spammers. Nobody there buys.
+abuse postmaster hostmaster webmaster spam security root admin administrator mailer-daemon
+noreply no-reply donotreply do-not-reply notifications notification alerts bounce unsubscribe
+privacy legal compliance gdpr dmca copyright accessibility
+billing accounts accounting accountspayable accountsreceivable ap ar invoices invoice payments payroll
+careers career jobs job hr hiring recruiting recruitment employment apply resume resumes
+support help helpdesk returns warranty press media

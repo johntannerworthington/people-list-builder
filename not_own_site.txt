@@ -1,0 +1,26 @@
+# A "website" on one of these domains is not the business's own site: social pages, free site builders,
+# directories, booking pages and link shorteners. Rows whose only website is one of these are treated as having
+# no website. Google Sites count too: every company on them shares one address, so an address cannot be matched to a company.
+# Free to use and extend.
+# One domain per line. Add the ones you find in your own lists.
+facebook.com fb.com fb.me instagram.com linkedin.com x.com twitter.com tiktok.com youtube.com pinterest.com
+tumblr.com quora.com wa.me nextdoor.com
+google.com g.page g.co goo.gl forms.gle business.site negocio.site bit.ly linktr.ee beacons.ai
+dot.cards
+wix.com wix.to wixsite.com wixstudio.com wixstudio.io wix-vibe-site.com godaddy.com godaddysites.com weebly.com
+wordpress.com blogspot.com squarespace.com square.com square.site squareup.com carrd.co ueni.com ueniweb.com
+jimdo.com jimdosite.com strikingly.com mystrikingly.com webador.com webadorsite.com webnode.com webnode.page
+webs.com yolasite.com site123.me simdif.com tripod.com homestead.com hostingersite.com sg-host.com b12sites.com
+durable.co durable.site zarlasites.com webflow.io framer.ai framer.website figma.site canva.site
+vercel.app pages.dev github.io replit.app lovable.app base44.app manus.space chatgpt.site myshopify.com
+company.site co.site brand.page brand.site contact.page now.site localo.site
+jobbersites.com getjobber.com housecallpro.com hibuwebsites.com thryv.com gosite.com houzzsite.com voolt.com
+calendly.com jotform.com setmore.com simplybook.me as.me glossgenius.com
+yelp.com bbb.org angi.com angieslist.com homeadvisor.com thumbtack.com houzz.com porch.com networx.com
+yellowpages.com superpages.com dexknows.com mapquest.com manta.com hotfrog.com merchantcircle.com alignable.com
+birdeye.com expertise.com bizapedia.com buildzoom.com chamberofcommerce.com thebluebook.com wheree.com hub.biz
+localsearch.com n49.com opendi.us cylex.us.com citylocal101.com infopaginas.com pissedconsumer.com zumvu.com
+edan.io any.market billdu.me jany.io univer.se nicepage.io zensmb.com webzum.com pr.business local.pro
+placeid.site biztrade.io contractorplus.app contractorplus.com yourwebsitespace.com localo.com localo.site
+getbusinessnearme.com golocalbusinessconnect.com justplainbusiness.com publicreputation.com relevantyellow.com
+ccblookup.com rymap.org zavolia.com sintra.site managebuilding.com

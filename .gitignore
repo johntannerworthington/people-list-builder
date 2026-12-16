@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+out/
+__pycache__/
+.DS_Store
+*.sqlite
+*.csv
+!examples/*.csv
